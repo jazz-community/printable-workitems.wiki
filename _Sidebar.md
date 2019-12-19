@@ -6,7 +6,7 @@
 - [Use Configuration attribute](Dashboard-Widget#use-configuration-attribute)
 - [Advanced Selection with Printing](Dashboard-Widget#advanced-selection-with-printing)
 
-# Configuration
+# [Configuration](Configuration)
  [Welcome to Printable Workitem Dashboard Widget Configurator!](Configuration#welcome-to-printable-workitem-dashboard-widget-configurator)
 - [Configuration](Configuration#configuration)
 	- [Structure](Configuration#structure)
