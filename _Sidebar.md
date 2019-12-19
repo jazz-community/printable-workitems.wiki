@@ -1,7 +1,7 @@
 # [Home](#home)
 
 # Dashboard Widget
-- [Add Widget](#add-widget)
+- [Add Widget](Configuration#add-widget)
 - [Widget Configuration](#widget-configuration)
 - [Use Configuration attribute](#use-configuration-attribute)
 - [Advanced Selection with Printing](#advanced-selection-with-printing)
