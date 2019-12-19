@@ -1,10 +1,10 @@
 # [Home](#home)
 
 # Dashboard Widget
-- [Add Widget](Configuration#add-widget)
-- [Widget Configuration](#widget-configuration)
-- [Use Configuration attribute](#use-configuration-attribute)
-- [Advanced Selection with Printing](#advanced-selection-with-printing)
+- [Add Widget](Dashboard-Widget#add-widget)
+- [Widget Configuration](Dashboard-Widget#widget-configuration)
+- [Use Configuration attribute](Dashboard-Widget#use-configuration-attribute)
+- [Advanced Selection with Printing](Dashboard-Widget#advanced-selection-with-printing)
 
 # Configuration
  [Welcome to Printable Workitem Dashboard Widget Configurator!](#welcome-to-printable-workitem-dashboard-widget-configurator)
