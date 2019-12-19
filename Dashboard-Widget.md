@@ -1,3 +1,9 @@
+## Page Contents
+- [Add Widget](#add-widget)
+- [Widget Configuration](#widget-configuration)
+- [Use Configuration attribute](#use-configuration-attribute)
+- [Advanced Selection with Printing](#advanced-selection-with-printing)
+
 # Add Widget
 In order for the Widget to get displayed, it needs to be added first.The steps necessary to achieve that will be explained in the following section.
 
