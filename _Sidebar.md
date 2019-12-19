@@ -1,6 +1,6 @@
-# [Home](#home)
+# [Home]()
 
-# Dashboard Widget
+# [Dashboard Widget](Dashboard-Widget)
 - [Add Widget](Dashboard-Widget#add-widget)
 - [Widget Configuration](Dashboard-Widget#widget-configuration)
 - [Use Configuration attribute](Dashboard-Widget#use-configuration-attribute)
