@@ -667,3 +667,49 @@ With this keyword, you'll have the possibility to create a clickable Text, which
 
 - Display the link to the first child as "To First Child"
 - - Smart-Command: ``{{children:0:_url#[t:link;s:1;link:To First Child]}}``
+
+### Toggle
+
+In order to use this attribute, you need to set the **"t / type"** value as **toggle**.
+With this attribute, you'll have the possibility to **hide** and **show** a 
+
+The Color of the arrow is based on the Font-Color.
+
+|||
+|-|-|
+|t/type|The type of the Smart-Command|
+|s/show|show (0 = false, 1 = true)|
+|toggle|List of all the Areas which should be toggled when clicked. IDs need to be separated with a ','|
+|default (Optional)|The state of toggle. Possible values are 'hidden' and 'show'. If not set the default is 'show'|
+|blink (Optional)|Color of the blink. Text-Color or HEX value can be used. When using a HEX value '#' needs to be replace by '_'. If this property isn't set, no blinking will happen. The blinking will not be disabled once the arrow was clicked. During the Print-Process the blink will be disabled|
+
+#### Full Example
+- Toggle Region with ID 4
+```
+{{id#[t:toggle;s:1;toggle:4]}}
+```
+
+- Toggle Regions with IDs 4 and 6
+```
+{{id#[t:toggle;s:1;toggle:4,6]}}
+```
+
+- Toggle Regions with IDs 4 and 6 and have them Hidden at the start
+```
+{{id#[t:toggle;s:1;toggle:4,6;default:hidden]}}
+```
+
+- Toggle Regions with IDs 4 and 6 and make the toggle blink yellow
+```
+{{id#[t:toggle;s:1;toggle:4,6;blink:yellow]}}
+```
+
+- Toggle Regions with IDs 4 and 6 and make the toggle blink #FF00FF (Purple)
+```
+{{id#[t:toggle;s:1;toggle:4,6;blink:_FF00FF]}}
+```
+
+- Toggle Regions with IDs 4 and 6, have them Hidden at the start and make the toggle blink yellow
+```
+{{id#[t:toggle;s:1;toggle:4,6;default:hidden;blink:yellow]}}
+```
