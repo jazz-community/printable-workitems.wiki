@@ -41,6 +41,7 @@ With this tool you have the possibility to create and edit the configurations wh
 		- [Special Cases](#special-cases)
 		- [Query](#query)
 		- [Print Plan](#print-plan)
+		- [Current](#current)
 		- [Match](#match)
 		- [Command](#command)
 		- [Optional Command](#optional-command)
@@ -317,6 +318,30 @@ If a "Plan" is selected during printing, the **"rank"** and other additional inf
 |``com.siemens.bt.jazz.printableworkitems.custom.plan.summary``|The Summary from the Workitem|Some Text|
 |``com.siemens.bt.jazz.printableworkitems.custom.plan.type``|The Type from the Workitem|Task|
 |``com.siemens.bt.jazz.printableworkitems.custom.plan.localRank``|The Rank, in relation to the local list.The Sequence for all Workitems, which aren't ranked, can't be guaranteed.|1|
+
+
+### Current
+
+You can get information about the user viewing the Printable-Workitem or the current time and date with the custom "current" key.
+
+|Keyword|Description|Example|
+|-|-|-|
+|current.user.archived|Is the current user archived|false|
+|current.user.emailAddress|E-Mail of the current user|admin@admin.fake|
+|current.user.immutable|-|true|
+|current.user.itemId|ID of the current user|_abcdefg12345|
+|current.user.modified|Last time user was modified|2019-05-03T12:34:56.789Z|
+|current.user.name|Name of the current user|ADMIN|
+|current.user.stateId|**Not** the same as the **itemId**|_12345gfedcba|
+|current.user.userId|ID of the current user|admin@admin.fake|
+|current.date|The current date and time. Can be modified with the "date" Smart-Command|Tue, 30 Nov 2021 12:34:56 GMT|
+|current.date.f.g.time|Current time in the HH:MM:SS format|12:34:56|
+|current.date.f.g.date|Current date in the dd/mm/yyyy format|30/11/2021|
+|current.date.f.us.date|Current date in the mm/dd/yyyy format|11/30/2021|
+|current.date.l.time|Current time, formatted by the Browser| 12:34:56 GMT+0100 (Central European Standard Time)|
+|current.date.l.date|Current date, formatted by the Browser|  Tue Nov 30 2021|
+
+The key "current.date" can be formatted with the help of the "date" Smart-Command. The sub-keys for "current.date" can't be formatted.
 
 ### Match
 
