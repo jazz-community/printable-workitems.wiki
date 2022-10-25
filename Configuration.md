@@ -558,6 +558,8 @@ If the given Value can't be converted to a Date, it will display the Value witho
 - dd = Shows the day of the Date. If the value is lower than 10, it will be added a "0" as the first character
 - m = Shows month of the Date
 - mm = Shows the month of the Date. If the value is lower than 10, it will be added a "0" as the first character
+- mmm = Month as short text
+- mmmm = Month as full text
 - yy = Shows last two digets of the year of the Date
 - yyyy = Shows the full year of the Date.
 
@@ -578,6 +580,12 @@ If the given Value can't be converted to a Date, it will display the Value witho
 - Show 'creationDate' Dates Time and Date (With escaped character [ : ] )
 - - Smart-Command: ``{{creationDate#[t:date;s:1;date:hh\:mnmn\:ss @ dd/mm/yyyy]}}``
 - - Translated Value: ``14:39:00 @ 15/04/2019``
+- Show 'creationDate' Dates Time and Month
+- - Smart-Command: ``{{creationDate#[t:date;s:1;date:dd mmm]}}``
+- - Translated Value: 12 Oct
+- Show 'creationDate' Dates Time and Month
+- - Smart-Command: ``{{creationDate#[t:date;s:1;date:dd mmmm]}}``
+- - Translated Value: 12 October
 
 ### image
 
