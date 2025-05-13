@@ -59,6 +59,10 @@ With this tool you have the possibility to create and edit the configurations wh
 			- [Full Example](#full-example-2)
 		- [link](#link)
 			- [Full Example](#full-example-3)
+		- [linkRegionAttribute](#linkRegionAttribute)
+			- [Full Example](#full-example-4)
+		- [wiki](#wiki)
+			- [Full Example](#full-example-5)
 
 
 # Configuration
@@ -745,4 +749,24 @@ The Color of the arrow is based on the Font-Color.
 - Toggle Regions with IDs 4 and 6, have them Hidden at the start and make the toggle blink yellow
 ```
 {{id#[t:toggle;s:1;toggle:4,6;default:hidden;blink:yellow]}}
+```
+
+### linkRegionAttribute
+
+If you want to make a region clickable and it then open a link which is defined by an attribute you can use this command.
+
+| Key | Value |
+|-|-|
+| t/type | The type of the Smart-Command |
+| location | The attribute the link value should be read from |
+| cursor (optinal) | The cursor which should get showm. [List of cursors](https://developer.mozilla.org/en-US/docs/Web/CSS/cursor) |
+
+### wiki
+
+Starting with EWM 7.1, IBM introduced support for "wiki syntax," a customized version of Markdown. To enable content conversion using this syntax, you must mark the corresponding key with a designated smart command.
+
+#### Full example
+- Display a key using the wiki syntax
+```
+{{com.ibm.team.workitem.attribute.checklistNotes#[t:wiki]}}
 ```
