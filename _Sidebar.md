@@ -62,3 +62,7 @@
 			- [Full Example](#full-example-2)
 		- [link](Configuration#link)
 			- [Full Example](#full-example-3)
+		- [linkRegionAttribute](#linkRegionAttribute)
+			- [Full Example](#full-example-4)
+		- [wiki](#wiki)
+			- [Full Example](#full-example-5)
